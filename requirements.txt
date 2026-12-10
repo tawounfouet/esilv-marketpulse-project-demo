@@ -1,0 +1,6 @@
+
+# MarketPulse runtime dependencies - Python 3.12
+# Versions use compatible ranges to avoid unexpected major-version changes.
+dash>=4.5,<5
+pandas>=3.1,<4
+yfinance>=1.8,<2
