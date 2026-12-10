@@ -1,0 +1,14 @@
+
+# Project configuration for the MarketPulse demonstration.
+# Runtime dependencies are maintained in requirements.txt for the TD.
+
+[tool.ruff]
+target-version = "py312"
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

@@ -1,0 +1,29 @@
+
+# Python environment and local secrets
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+build/
+dist/
+.coverage
+htmlcov/
+
+# IDE and operating system
+.DS_Store
+.idea/
+.vscode/
+
+# Generated financial data (not the versioned test fixtures)
+data/raw/
+data/processed/
+*.log
